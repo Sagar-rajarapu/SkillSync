@@ -1,0 +1,56 @@
+# API Framework (Py3.12-compatible with Pydantic v2)
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+email-validator==2.0.0
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.0.1
+httpx==0.23.3
+PyJWT==2.8.0
+cryptography==41.0.5
+
+# Database
+sqlalchemy==2.0.7
+# Use a version that has prebuilt Windows wheels
+psycopg2-binary==2.9.11
+alembic==1.10.2
+
+# Supabase
+supabase==1.0.3
+
+# AI & ML (optional in development on Windows; comment out to avoid build issues)
+# sentence-transformers==2.2.2
+# scikit-learn==1.2.2
+# spacy==3.5.1
+numpy==1.26.4
+pandas==2.0.0
+# joblib==1.2.0
+# transformers==4.27.2
+# torch==2.0.0
+
+# File Processing
+python-docx==0.8.11
+PyPDF2==3.0.1
+
+# Search
+elasticsearch==8.7.0
+opensearch-py==2.2.0
+
+# Caching & Queues
+redis==4.5.4
+celery==5.2.7
+
+# Utils
+python-dotenv==1.0.0
+tenacity==8.2.2
+requests==2.28.2
+# Pin aiohttp to a Py3.12 Windows wheel to avoid building C extensions
+aiohttp==3.9.5
+pytest==7.3.1
+pytest-asyncio==0.21.0
+
+# Download spaCy model
+# Run after installing: python -m spacy download en_core_web_sm

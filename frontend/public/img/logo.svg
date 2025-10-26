@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <style>
+    .logo-text { fill: #0091ff; font-family: Arial, sans-serif; font-weight: bold; font-size: 120px; }
+  </style>
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5eff5a" />
+      <stop offset="100%" style="stop-color:#0091ff" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(100, 50)">
+    <!-- Two circle heads -->
+    <circle cx="80" cy="70" r="45" stroke-width="15" stroke="url(#gradient)" fill="transparent" />
+    <circle cx="220" cy="70" r="45" stroke-width="15" stroke="#0091ff" fill="transparent" />
+    
+    <!-- Body shapes with connection -->
+    <path d="M30,130 Q30,200 80,200 L130,200 L180,150 L130,100 L80,100 Q30,100 30,130 Z" 
+          stroke-width="15" stroke="#5eff5a" fill="transparent" />
+    <path d="M270,130 Q270,200 220,200 L170,150 L220,100 Q270,100 270,130 Z" 
+          stroke-width="15" stroke="#0091ff" fill="transparent" />
+  </g>
+  
+  <!-- Text part -->
+  <text x="100" y="430" class="logo-text">SkillSync</text>
+</svg> 

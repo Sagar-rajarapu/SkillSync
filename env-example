@@ -1,0 +1,29 @@
+# ========================================
+# SUPABASE CONFIGURATION (REQUIRED)
+# ========================================
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_ANON_KEY=your-anon-key-here
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
+SUPABASE_DB_PASSWORD=your-database-password-here
+
+# ========================================
+# DATABASE CONFIGURATION
+# ========================================
+DATABASE_URL=postgresql://postgres:your-db-password@db.your-project-ref.supabase.co:5432/postgres
+
+# ========================================
+# APPLICATION SETTINGS
+# ========================================
+ENVIRONMENT=development
+DEBUG=true
+SECRET_KEY=your-secret-key-change-in-production
+FRONTEND_URL=http://localhost:3000
+BACKEND_URL=http://localhost:8000
+
+# ========================================
+# REDIS (OPTIONAL)
+# ========================================
+REDIS_ENABLED=false
+REDIS_URL=redis://localhost:6379/0
+
+
